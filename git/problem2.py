@@ -1,0 +1,1 @@
+print("".join([str((int(a)+3)%10) for a in input("son uchun: ")]))
